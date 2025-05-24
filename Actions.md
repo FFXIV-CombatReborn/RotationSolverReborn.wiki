@@ -25,9 +25,6 @@
 > [
 > Automatic Healing Thresholds ](Auto#automatic-healing-thresholds).
 
-### Show on CD window
-> Toggles whether this action is in the System.Xml.XmlElement window.
-
 ### Enabled (Action Name)
 > Enable or disable the usage of a skill. Turning this option off prevents RSR from using it completely.
 
