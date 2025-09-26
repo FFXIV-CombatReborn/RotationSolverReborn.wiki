@@ -2,10 +2,6 @@
 > The duration of special windows opened by /rotation commands by default.
 > (Found in Main => Macros)
 
-### Action Execution Delay
-> Random time in seconds to wait before RSR can take another action.
-> (RSR will not take actions during window).
-
 ### Clicking actions random delay range
 > Delay between showing the clicking/pressing effect on the actions
 > in your hotbars.
